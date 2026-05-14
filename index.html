@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optikai hálózatok és FTTH rendszerek Kvíz</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.45);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+
+.question{
+    background:#334155;
+    padding:18px;
+    margin-bottom:24px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.result{
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.correct{
+    color:#22c55e;
+}
+
+.wrong{
+    color:#ef4444;
+}
+
+.feedback{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+code{
+    background:#0f172a;
+    color:#facc15;
+    padding:2px 6px;
+    border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Optikai hálózatok és FTTH rendszerek Kvíz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. Mi az optikai adatátvitel alapelve?</h3>
+
+<label><input type="radio" name="q1" value="a">
+Adatok továbbítása fényimpulzusokkal</label><br>
+
+<label><input type="radio" name="q1" value="b">
+Elektromos jelek modulálása rézkábelen</label><br>
+
+<label><input type="radio" name="q1" value="c">
+Rádiófrekvenciás hullámok visszaverése</label>
+</div>
+
+<div class="question">
+<h3>2. Mi biztosítja, hogy a fény az optikai szálban maradjon?</h3>
+
+<label><input type="radio" name="q2" value="a">
+Teljes belső visszaverődés</label><br>
+
+<label><input type="radio" name="q2" value="b">
+Mágneses árnyékolás</label><br>
+
+<label><input type="radio" name="q2" value="c">
+Koaxiális impedanciaillesztés</label>
+</div>
+
+<div class="question">
+<h3>3. Mi a cladding szerepe az optikai kábelben?</h3>
+
+<label><input type="radio" name="q3" value="a">
+A fény visszaverésének biztosítása</label><br>
+
+<label><input type="radio" name="q3" value="b">
+Az elektromos zaj szűrése</label><br>
+
+<label><input type="radio" name="q3" value="c">
+Az optikai teljesítmény erősítése</label>
+</div>
+
+<div class="question">
+<h3>4. Melyik jellemző igaz a singlemode optikai kábelre?</h3>
+
+<label><input type="radio" name="q4" value="a">
+Kisebb csillapítás és nagyobb távolság</label><br>
+
+<label><input type="radio" name="q4" value="b">
+Nagyobb magátmérő és rövidebb hullámhossz</label><br>
+
+<label><input type="radio" name="q4" value="c">
+Csak beltéri hálózatokban használható</label>
+</div>
+
+<div class="question">
+<h3>5. Melyik tipikus singlemode méret?</h3>
+
+<label><input type="radio" name="q5" value="a">
+9/125 µm</label><br>
+
+<label><input type="radio" name="q5" value="b">
+50/50 µm</label><br>
+
+<label><input type="radio" name="q5" value="c">
+62.5/250 µm</label>
+</div>
+
+<div class="question">
+<h3>6. Hol használják gyakran a multimode optikai kábelt?</h3>
+
+<label><input type="radio" name="q6" value="a">
+Adatközpontokban és rövid LAN kapcsolatoknál</label><br>
+
+<label><input type="radio" name="q6" value="b">
+Tengeralatti szolgáltatói gerinchálózatokban</label><br>
+
+<label><input type="radio" name="q6" value="c">
+Kizárólag GPON rendszerekben</label>
+</div>
+
+<div class="question">
+<h3>7. Melyik csatlakozó kisebb méretű és nagy sűrűségű rendszerekhez ideális?</h3>
+
+<label><input type="radio" name="q7" value="a">
+LC</label><br>
+
+<label><input type="radio" name="q7" value="b">
+SC</label><br>
+
+<label><input type="radio" name="q7" value="c">
+ST</label>
+</div>
+
+<div class="question">
+<h3>8. Mi jellemzi az APC csatlakozót?</h3>
+
+<label><input type="radio" name="q8" value="a">
+Döntött végfelület és kisebb visszaverődés</label><br>
+
+<label><input type="radio" name="q8" value="b">
+Nagyobb elektromos árnyékolás</label><br>
+
+<label><input type="radio" name="q8" value="c">
+Koaxiális adapter szükséges hozzá</label>
+</div>
+
+<div class="question">
+<h3>9. Mire használható az OTDR?</h3>
+
+<label><input type="radio" name="q9" value="a">
+Szakadás és csillapítás mérésére</label><br>
+
+<label><input type="radio" name="q9" value="b">
+WiFi interferencia elemzésére</label><br>
+
+<label><input type="radio" name="q9" value="c">
+PoE teljesítmény mérésére</label>
+</div>
+
+<div class="question">
+<h3>10. Mit jelent az optikai csillapítás?</h3>
+
+<label><input type="radio" name="q10" value="a">
+A jel gyengülését az optikai szálban</label><br>
+
+<label><input type="radio" name="q10" value="b">
+A lézer impulzusainak frekvencianövekedését</label><br>
+
+<label><input type="radio" name="q10" value="c">
+Az optikai patch panel túlterhelését</label>
+</div>
+
+<div class="question">
+<h3>11. Mi okozhat nagy optikai csillapítást?</h3>
+
+<label><input type="radio" name="q11" value="a">
+Szennyezett csatlakozó vagy rossz hegesztés</label><br>
+
+<label><input type="radio" name="q11" value="b">
+Túl sok VLAN konfiguráció</label><br>
+
+<label><input type="radio" name="q11" value="c">
+Hibás DHCP scope</label>
+</div>
+
+<div class="question">
+<h3>12. Mi a GPON jelentése?</h3>
+
+<label><input type="radio" name="q12" value="a">
+Gigabit Passive Optical Network</label><br>
+
+<label><input type="radio" name="q12" value="b">
+General Packet Optical Node</label><br>
+
+<label><input type="radio" name="q12" value="c">
+Global Passive Output Network</label>
+</div>
+
+<div class="question">
+<h3>13. Mi az OLT feladata GPON hálózatban?</h3>
+
+<label><input type="radio" name="q13" value="a">
+A szolgáltató központi optikai eszköze</label><br>
+
+<label><input type="radio" name="q13" value="b">
+Az előfizetői WiFi kezelése</label><br>
+
+<label><input type="radio" name="q13" value="c">
+Optikai kábelek automatikus hegesztése</label>
+</div>
+
+<div class="question">
+<h3>14. Mire szolgál a splitter GPON rendszerben?</h3>
+
+<label><input type="radio" name="q14" value="a">
+Az optikai jel passzív elosztására</label><br>
+
+<label><input type="radio" name="q14" value="b">
+A csillapítás elektronikus kompenzálására</label><br>
+
+<label><input type="radio" name="q14" value="c">
+Az ONU IP-cím kiosztására</label>
+</div>
+
+<div class="question">
+<h3>15. Mi az ONT vagy ONU feladata?</h3>
+
+<label><input type="radio" name="q15" value="a">
+Az optikai jel Ethernet jellé alakítása</label><br>
+
+<label><input type="radio" name="q15" value="b">
+A GPON trunk routing kezelése</label><br>
+
+<label><input type="radio" name="q15" value="c">
+Az optikai szál teljesítményének növelése</label>
+</div>
+
+<div class="question">
+<h3>16. Miért fontos az optikai csatlakozók tisztítása?</h3>
+
+<label><input type="radio" name="q16" value="a">
+A szennyeződés jelentős jelveszteséget okozhat</label><br>
+
+<label><input type="radio" name="q16" value="b">
+A kábel színe megváltozhat</label><br>
+
+<label><input type="radio" name="q16" value="c">
+Csökkenti a switch CPU-terhelését</label>
+</div>
+
+<div class="question">
+<h3>17. Miért veszélyes belenézni az optikai szálba?</h3>
+
+<label><input type="radio" name="q17" value="a">
+A lézersugár károsíthatja a szemet</label><br>
+
+<label><input type="radio" name="q17" value="b">
+Az optikai szál mágneses sugárzást bocsát ki</label><br>
+
+<label><input type="radio" name="q17" value="c">
+A csatlakozó elektrosztatikus kisülést okozhat</label>
+</div>
+
+<div class="question">
+<h3>18. Mit mutathat egy OTDR grafikon?</h3>
+
+<label><input type="radio" name="q18" value="a">
+Szakadásokat, csatlakozókat és csillapítási pontokat</label><br>
+
+<label><input type="radio" name="q18" value="b">
+WiFi roaming eseményeket</label><br>
+
+<label><input type="radio" name="q18" value="c">
+Layer3 routing hurkokat</label>
+</div>
+
+<div class="question">
+<h3>19. Mi az FTTH jelentése?</h3>
+
+<label><input type="radio" name="q19" value="a">
+Fiber To The Home</label><br>
+
+<label><input type="radio" name="q19" value="b">
+Fast Transmission Through Hub</label><br>
+
+<label><input type="radio" name="q19" value="c">
+Fiber Trunk Transfer Host</label>
+</div>
+
+<div class="question">
+<h3>20. Mi az FTTH egyik legfontosabb előnye?</h3>
+
+<label><input type="radio" name="q20" value="a">
+Nagy sebesség és alacsony késleltetés</label><br>
+
+<label><input type="radio" name="q20" value="b">
+Nem igényel végberendezést</label><br>
+
+<label><input type="radio" name="q20" value="c">
+Csak multimode hálózatokon működik</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Kvíz kiértékelése</button>
+
+<div class="result" id="result"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+const answers = {
+
+q1:{correct:"a",text:"Adatok továbbítása fényimpulzusokkal"},
+q2:{correct:"a",text:"Teljes belső visszaverődés"},
+q3:{correct:"a",text:"A fény visszaverésének biztosítása"},
+q4:{correct:"a",text:"Kisebb csillapítás és nagyobb távolság"},
+q5:{correct:"a",text:"9/125 µm"},
+q6:{correct:"a",text:"Adatközpontokban és rövid LAN kapcsolatoknál"},
+q7:{correct:"a",text:"LC"},
+q8:{correct:"a",text:"Döntött végfelület és kisebb visszaverődés"},
+q9:{correct:"a",text:"Szakadás és csillapítás mérésére"},
+q10:{correct:"a",text:"A jel gyengülését az optikai szálban"},
+q11:{correct:"a",text:"Szennyezett csatlakozó vagy rossz hegesztés"},
+q12:{correct:"a",text:"Gigabit Passive Optical Network"},
+q13:{correct:"a",text:"A szolgáltató központi optikai eszköze"},
+q14:{correct:"a",text:"Az optikai jel passzív elosztására"},
+q15:{correct:"a",text:"Az optikai jel Ethernet jellé alakítása"},
+q16:{correct:"a",text:"A szennyeződés jelentős jelveszteséget okozhat"},
+q17:{correct:"a",text:"A lézersugár károsíthatja a szemet"},
+q18:{correct:"a",text:"Szakadásokat, csatlakozókat és csillapítási pontokat"},
+q19:{correct:"a",text:"Fiber To The Home"},
+q20:{correct:"a",text:"Nagy sebesség és alacsony késleltetés"}
+
+};
+
+let score = 0;
+
+document.querySelectorAll(".feedback").forEach(el => el.remove());
+
+document.querySelectorAll(".question").forEach(q => {
+q.style.border = "none";
+});
+
+for(let q in answers){
+
+let selected = document.querySelector(`input[name="${q}"]:checked`);
+let firstInput = document.querySelector(`input[name="${q}"]`);
+
+if(!firstInput) continue;
+
+let questionDiv = firstInput.closest(".question");
+
+if(selected && selected.value === answers[q].correct){
+
+score++;
+
+questionDiv.style.border = "3px solid #22c55e";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#22c55e";
+feedback.innerHTML = "✔ Helyes válasz!";
+questionDiv.appendChild(feedback);
+
+}else{
+
+questionDiv.style.border = "3px solid #ef4444";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#ef4444";
+feedback.innerHTML = `✖ Helyes válasz: <b>${answers[q].text}</b>`;
+questionDiv.appendChild(feedback);
+
+}
+
+}
+
+const result = document.getElementById("result");
+
+result.innerHTML = `Eredmény: ${score} / 20`;
+
+if(score >= 17){
+
+result.className = "result correct";
+result.innerHTML += "<br>Kiváló! Már majdnem optikai hegesztőt kérsz karácsonyra teljesen önszántadból.";
+
+}else if(score >= 10){
+
+result.className = "result";
+result.innerHTML += "<br>Nem rossz. Az FTTH még működik, és az OTDR sem sír.";
+
+}else{
+
+result.className = "result wrong";
+result.innerHTML += "<br>A splitter rendben, de valaki megfogta az optikai csatlakozó végét zsíros kézzel. A hálózat most személyes sértésként kezeli a fizika törvényeit.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
